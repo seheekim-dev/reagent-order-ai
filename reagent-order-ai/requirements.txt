@@ -1,4 +1,0 @@
-flask
-ollama
-openpyxl
-pywin32
